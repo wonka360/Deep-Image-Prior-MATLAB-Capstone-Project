@@ -7,7 +7,7 @@ addpath 'Common Functions'
 addpath 'Models'
 %%
 %[text] ## Load Image
-Image_name = 'childGT.jpeg';
+Image_name = 'childGT.jpg';
 
 
 GT_substring = contains(Image_name, 'GT');
