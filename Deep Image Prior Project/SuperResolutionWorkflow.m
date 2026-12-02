@@ -282,8 +282,8 @@ end
 %%
 %[text] ## Save Network
 % --- Save the Model and Artifacts ---
-save('SuperResolutionWeights.mat', 'net', 'net_input_saved', 'out_avg');
-fprintf('Model and noise tensor saved to SuperResolutionWeights.mat\n');
+save('SuperResolution_ModelWeights_local.mat', 'net', 'net_input_saved', 'out_avg');
+fprintf('Model and noise tensor saved to SuperResolution_ModelWeights_local.mat\n');
 
 %[appendix]{"version":"1.0"}
 %---
