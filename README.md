@@ -69,7 +69,7 @@ In the table below, the image in column 1, row 1 has undergone severe spatial de
 The minimization problem was formulated as such
 
 ```math
-\theta^* = \arg\min\limits_\theta \|M \odot f_\theta(z) - x_o\|^2 + \lambda\dotR(x)
+\theta^* = \arg\min\limits_\theta \|M \odot f_\theta(z) - x_o\|^2 + \lambda \cdot R(x)
 ```
 
 
