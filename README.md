@@ -80,9 +80,9 @@ To counter this problem, we introduce interpolation as a prior in the optimizati
 ```math
 \theta^* = \arg\min\limits_\theta (\|M \odot f_\theta(z) - x_o\|^2 + lam^iter\cdot\|H \odot (f_\theta(z) - interp)\|^2) + \lambda \cdot R(x)
 
+```
 H = 1 - M
 interp = region_fill(x_o, H)
-```
 
 | Inpainted Image | DePainted Image through DIP |
 | :---: | :---: |
