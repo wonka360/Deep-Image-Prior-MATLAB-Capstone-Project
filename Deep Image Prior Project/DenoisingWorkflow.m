@@ -183,8 +183,7 @@ net_input_saved = dlarray(net_input_saved, 'SSCB');
 % --- Training Loop ---
 for iter = 1:num_iter %[output:group:6066d82f]
     
-    accGradients = dlaccelerate(@modelGradients);
-    [loss, gradients, out, out_avg, state] = dlfeval(accGradients,...
+    [loss, gradients, out, out_avg, state] = dlfeval(@modelGradients,...
         net, net_input_saved, img_in, out_avg, exp_weight, reg_noise_std);
 
     [net, trailingAvg, trailingAvgSq] = adamupdate(net, gradients, ...
