@@ -84,7 +84,7 @@ To counter this problem, we introduce interpolation as a prior in the optimizati
 \begin{gather}
 H = 1 - M \\
 x_{\text{interp}} = \text{region\_fill}(x_o, H) \\
-0 \le \gamma < 1 \\
+0 < \gamma < 1 \\
 \text{iter} = \text{number of training iterations}
 \end{gather}
 ```
