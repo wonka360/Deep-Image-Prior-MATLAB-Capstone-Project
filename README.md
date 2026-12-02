@@ -100,7 +100,7 @@ x_{\text{interp}} = \text{region\_fill}(x_o, H) \\
 For super resolution $A$ = $d$ a down sampling operator where $d: \mathbb{R}^{rH \times rW \times C} \to \mathbb{R}^{H \times W \times C}$
 
 ```math
-\theta^* = \arg\min\limits_\theta \|d(f_\theta(z)) - x_o\|^2
+\theta^* = \arg\min\limits_\theta \|d(f_\theta(z)) - x_o\|^2 + \lambda \cdot R(x)
 ```
 
 | Low Resolution Image | Increased Resolution through DIP |
