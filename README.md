@@ -62,10 +62,14 @@ The problem is formulated as:
 
 For inpainting $A$ = $M$ (a binary mask operator). $A$ zeros out corrupted pixel locations
 
-The problem is formulated as
+Inpainting is a particular difficult and unbounded problem due to spatial degradation. In this solution the minimization problem was formulated in two distinct ways to address each modality of spatial degradation.
+
+In the table below, the image in column 1, row 1 has undergone severe spatial degradation. It is very difficult to guess the image that was supposed to be formed collectively by the degraded pixels just by looking at it. But as seen in the image in column 2, row 1 DIP is able to do a reconstruction of the severely degraded image.
+
+The minimization problem was formulated as such
 
 ```math
-\theta^* = \arg\min\limits_\theta \|M \odot f_\theta(z) - x_o\|^2
+\theta^* = \arg\min\limits_\theta \|M \odot f_\theta(z) - x_o\|^2 + \lambda \dot R(x)
 ```
 
 
