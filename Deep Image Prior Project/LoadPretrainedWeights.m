@@ -19,10 +19,10 @@ for i = 1:size(PreTrainedWeighFiles, 1) %[output:group:4ed65df3]
     fprintf('[%d] %s\n    %s\n\n', i, PreTrainedWeighFiles{i, 1}, formattedDesc); %[output:260ebf0e]
 end %[output:group:4ed65df3]
 
-% Prompt the user and validate the input
+userChoice = 1 % Enter a number (1-4) to select your file of interest (1 is the default)
+% Validate the input
 validInput = false;
 while ~validInput
-    userChoice = input('Enter a number (1-4) to select your file of interest: ');
 
     % Ensure input is a whole number strictly between 1 and 4
     if isnumeric(userChoice) && isscalar(userChoice) && ...
@@ -30,6 +30,7 @@ while ~validInput
         validInput = true;
     else
         fprintf('Invalid entry. You must enter a whole number between 1 and %d.\n\n', size(PreTrainedWeighFiles, 1));
+        return;
     end
 end
 
