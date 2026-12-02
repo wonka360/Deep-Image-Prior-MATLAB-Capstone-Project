@@ -78,7 +78,7 @@ This information isn't incorporated into the network however and so after optimi
 To counter this problem, we introduce interpolation as a prior in the optimization process by defining the minimization problem as such;
 
 ```math
-\theta^* = \arg\min\limits_\theta (\|M \odot f_\theta(z) - x_o\|^2 + \|H \odot (f_\theta(z) - \text(interpolated_image))\|^2) + \lambda \cdot R(x)
+\theta^* = \arg\min\limits_\theta (\|M \odot f_\theta(z) - x_o\|^2 + \|H \odot (f_\theta(z) - \interp)\|^2) + \lambda \cdot R(x)
 ```
 
 | Inpainted Image | DePainted Image through DIP |
