@@ -71,7 +71,15 @@ The minimization problem was formulated as such
 ```math
 \theta^* = \arg\min\limits_\theta \|M \odot f_\theta(z) - x_o\|^2 + \lambda \cdot R(x)
 ```
+For the second image under the 1st column the problem looks deceptively simple. Just by looking at the image, we could make a close accurate guess of what the clean image is supposed to look like. Unconsciously we are using a method called interpolation to make this reconstruction. Because texture is almost uniform in huge regions of the image and there are very few color changes within the image, we can easily fill in missing pixels just by looking at the surrounding pixels.
 
+This information isn't incorporated into the network however and so after optimization while the result is very plausible, there are a lot of annoying and stubborn artifacts such as smeared texts and ghost texts in the reconstructed image.
+
+To counter this problem, we introduce interpolation as a prior in the optimization process by defining the minimization problem as such;
+
+```math
+\theta^* = \arg\min\limits_\theta \(|M \odot f_\theta(z) - x_o\|^2 + |H \odot (f_\theta(z) - interpolated_image)\|^2) + \lambda \cdot R(x)
+```
 
 | Inpainted Image | DePainted Image through DIP |
 | :---: | :---: |
