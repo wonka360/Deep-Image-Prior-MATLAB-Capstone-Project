@@ -288,8 +288,8 @@ end
 %%
 %[text] ## Save Results
 % --- Save the Model and Artifacts ---
-save('Inpainting_Removal_ModelWeights1.mat', 'net', 'net_input_saved', 'out_avg');
-fprintf('Model and noise tensor saved to Inpainting_Removal_ModelWeights1.mat\n'); %[output:0fcef7fc]
+save('Inpainting_Removal_ModelWeights1_local.mat', 'net', 'net_input_saved', 'out_avg');
+fprintf('Model and noise tensor saved to Inpainting_Removal_ModelWeights1_local.mat\n'); %[output:0fcef7fc]
 
 
 %[appendix]{"version":"1.0"}
