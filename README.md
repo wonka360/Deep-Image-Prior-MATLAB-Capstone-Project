@@ -81,10 +81,12 @@ To counter this problem, we introduce interpolation as a prior in the optimizati
 \theta^* = \arg\min_\theta \left( \|M \odot f_\theta(z) - x_o\|^2 + \text{lam}^{\text{iter}} \cdot \|H \odot (f_\theta(z) - x_{\text{interp}})\|^2 \right) + \lambda \cdot R(x) 
 ```
 ```math
-H = 1 - M
-x_{\text{interp}} = region_fill(x_o, H)
-0 <= lam < 1
-iter = number of training iterations
+\begin{aligned}
+H &= 1 - M \\
+x_{\text{interp}} &= \text{region\_fill}(x_o, H) \\
+0 &\le \text{lam} < 1 \\
+\text{iter} &= \text{number of training iterations}
+\end{aligned}
 ```
 
 | Inpainted Image | DePainted Image through DIP |
