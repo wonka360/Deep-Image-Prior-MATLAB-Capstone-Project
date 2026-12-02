@@ -320,12 +320,12 @@ end
 %%
 %[text] ## Save Network
 % --- Save the Model and Artifacts ---
-%save('Denoising_ModelWeights.mat', 'net', 'net_input_saved', 'out_avg');
-%fprintf('Model and noise tensor saved to Denoising_ModelWeights.mat\n');
+save('Denoising_Weights_local.mat', 'net', 'net_input_saved', 'out_avg');
+fprintf('Model and noise tensor saved to Denoising_Weights_local.mat\n');
 %%
 %[text] ## See Results
 % 1. Load the saved model data
-data = load('Denoising_model.mat');
+data = load('Denoising_Weights_local.mat');
 
 % 2. Generate the raw prediction from the network
 pred_raw = predict(data.net, data.net_input_saved);
