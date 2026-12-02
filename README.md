@@ -78,7 +78,7 @@ This information isn't incorporated into the network however and so after optimi
 To counter this problem, we introduce interpolation as a prior in the optimization process by defining the minimization problem as such;
 
 ```math
-\theta^* = \arg\min_\theta \left( \|M \odot f_\theta(z) - x_o\|^2 + \text{lam}^{\text{iter}} \cdot \|H \odot (f_\theta(z) - x_{\text{interp}})\|^2 + \lambda \cdot R(x) \right)
+\theta^* = \arg\min_\theta \left( \|M \odot f_\theta(z) - x_o\|^2 + \text{lam}^{\text{iter}} \cdot \|H \odot (f_\theta(z) - x_{\text{interp}})\|^2 \right) + \lambda \cdot R(x) 
 ```
 H = 1 - M
 x_{\text{interp}} = region_fill(x_o, H)
