@@ -119,7 +119,7 @@ The following results were computed by comparing the ground truth image (childGT
 # How To Use This Program
 Download the folder 'Deep Image Prior Project', open the folder either in MATLAB online or MATLAB Desktop
 
-If you are interested just in the results, open LoadPretrainedWeights.m and run the file end to end. 
+If you are interested just in the results, open LoadPretrainedWeights.m and run the file end to end. In line 22 assign a file number (1-4) to userChoice variable inorder to switch between the results.
 
 To dive into the entire pipeline from start to finish for Denoising, Inpainting and Super Resolution,
 
@@ -127,6 +127,7 @@ To dive into the entire pipeline from start to finish for Denoising, Inpainting 
 - Open InpaintingWorkflowPt1.m for image inpainting removal (Severe spatial degradation).
 - Open InpaintingWorkflowPt2.m for image inpainting removal (Not so severe spatial degradation, unwanted text on an image).
 - Open SuperResolutionWorkflow.m for creating a High Resolution image from a low resolution image.
+- Open GenerateComparisonTable.m to generate the comparison table for Image Denoising.
 
 
 
