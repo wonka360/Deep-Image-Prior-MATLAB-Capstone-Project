@@ -114,7 +114,7 @@ The following results were computed by comparing the ground truth image (childGT
 | :---: | :---: | :---: |
 | DIP |30.18 | 0.95 |
 | imgaussfilt, sigma = 2 | 26.10 | 0.91 |
-| imbilatfilt, sigma = 2 | 20.55 | 0.57 |
+| imbilatfilt, sigma = 2 | 28.60 | 0.91 |
 
 # How To Use This Program
 Download the folder 'Deep Image Prior Project', open the folder either in MATLAB online or MATLAB Desktop
